@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoofMX Pro - Digital Roofing Business Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>RoofMX Pro</h1>
+                <p>Digital Roofing Business Manager</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="dashboard">
+        <div class="container">
+            <!-- Smart Quote Generator -->
+            <section class="feature-card">
+                <div class="feature-header">
+                    <h2>Smart Quote Generator</h2>
+                    <p>Generate instant cost estimates in Mexican pesos</p>
+                </div>
+                <div class="feature-content">
+                    <div class="input-group">
+                        <label>Roof Dimensions (m²)</label>
+                        <input type="number" placeholder="Enter roof area">
+                    </div>
+                    <div class="input-group">
+                        <label>Material Type</label>
+                        <select>
+                            <option>Select material...</option>
+                            <option>Clay Tiles</option>
+                            <option>Metal Sheets</option>
+                            <option>Concrete</option>
+                        </select>
+                    </div>
+                    <button class="primary-btn">Generate Quote</button>
+                    <div class="estimate-display">
+                        <span class="estimate-label">Estimated Cost:</span>
+                        <span class="estimate-amount">$25,450 MXN</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Material Cost Calculator -->
+            <section class="feature-card">
+                <div class="feature-header">
+                    <h2>Material Calculator</h2>
+                    <p>Real-time pricing for roofing materials in Mexico</p>
+                </div>
+                <div class="feature-content">
+                    <div class="material-grid">
+                        <div class="material-item">
+                            <h3>Clay Tiles</h3>
+                            <p class="price">$45 MXN/m²</p>
+                            <p class="supplier">Supplier: Tejas Mexicanas SA</p>
+                        </div>
+                        <div class="material-item">
+                            <h3>Metal Sheets</h3>
+                            <p class="price">$120 MXN/m²</p>
+                            <p class="supplier">Supplier: MetalTech MX</p>
+                        </div>
+                        <div class="material-item">
+                            <h3>Concrete</h3>
+                            <p class="price">$85 MXN/m²</p>
+                            <p class="supplier">Supplier: Cemex Mexico</p>
+                        </div>
+                    </div>
+                    <button class="secondary-btn">View All Materials</button>
+                </div>
+            </section>
+
+            <!-- Project Photo Gallery -->
+            <section class="feature-card">
+                <div class="feature-header">
+                    <h2>Project Gallery</h2>
+                    <p>Showcase your work with before/after photos</p>
+                </div>
+                <div class="feature-content">
+                    <div class="gallery-grid">
+                        <div class="photo-card">
+                            <div class="photo-placeholder">Before</div>
+                            <p>Casa Rodriguez - Clay Tile Installation</p>
+                        </div>
+                        <div class="photo-card">
+                            <div class="photo-placeholder">After</div>
+                            <p>Completed Project - 2 days</p>
+                        </div>
+                        <div class="photo-card">
+                            <div class="photo-placeholder">Before</div>
+                            <p>Warehouse Metal Roof Repair</p>
+                        </div>
+                        <div class="photo-card">
+                            <div class="photo-placeholder">After</div>
+                            <p>Finished Metal Sheet Installation</p>
+                        </div>
+                    </div>
+                    <button class="secondary-btn">Upload New Photos</button>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
